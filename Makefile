@@ -59,7 +59,6 @@ test: format src_test_suite mas_test_suite
 clean:
 	@echo "==> Cleaning output files..."
 	rm -f out/*.o
-	rm -f boot-dev-basics/*.o
 
 # Generate code style
 code-style:
